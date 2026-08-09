@@ -289,3 +289,24 @@ body {
     color: white;
     font-size: 0.85rem;
 }
+
+/* vista de teléfono*/
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column;
+    }
+
+    .encabezado {
+        flex-direction: column;
+        height: auto;
+        padding: 12px;
+    }
+
+    body {
+        padding-top: 110px;
+    }
+
+    .barra-lateral {
+        position: static;
+    }
+}
