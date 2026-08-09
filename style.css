@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(18, 18, 18);
+    color: aliceblue;
+    padding-top: 80px;
+}
+
+/* encabezado */
+.encabezado {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(21, 21, 21);
+    display: flex;
+    justify-content: space-between; /*logo a la izquierda y menú a la derecha*/
+    align-items: center;
+    padding: 0 5%;
+    border-bottom: 2.5px solid rgb(151, 63, 205);
+    z-index: 1000;
+}
+
+/*logo*/
+.logo img {
+    height: 85px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 40px;
+    box-shadow: 0 0 30px rgb(151, 63, 205);
+}
+
+/* diseño del menu */
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+.menu a {
+    color: rgb(195, 196, 196);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.menu a:hover {
+    color: rgba(179, 95, 232, 0.873);
+    text-shadow: 0 0 50px;
+}
+
+/*contenedor principal*/
+.contenedor-principal {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    gap: 25px;
+}
+
+/*área del contenido de la one page*/
+.contenido {
+    flex: 3;
+}
+
+/*diseño de las secciones*/
+.seccion-pantalla {
+    min-height: 80vh;
+    padding: 50px 30px;
+    margin-bottom: 25px;
+    background-color: rgba(21, 21, 21, 0.904);
+    border-radius: 12px;
+    border: 1px ridge rgba(179, 95, 232, 0.873);
+    box-shadow: 0 0 18px rgba(179, 95, 232, 0.873);
+}
+
+.seccion-pantalla h1, .seccion-pantalla h2 {
+    font-size: 2.2rem;
+    color: rgb(226, 227, 227);
+    margin-bottom: 20px;
+    border-bottom: 3px ridge hsla(296, 92%, 57%, 0.899);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.seccion-pantalla p {
+    line-height: 1.6;
+    color: white;
+    font-size: 1.3rem;
+}
+
+/* estructura y diseño para la foto de presentación */
+.foto-presentacion {
+    margin-top: 25px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-presentacion img {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: fill;
+    border-radius: 10px;
+}
+
+.foto-presentacion img:hover {
+    opacity: 0.8;
+}
+
+/*estructura de las cards*/
+.galeria-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/*diseño de las cards*/
+.card {
+    background-color: rgba(26, 26, 26, 0.862);
+    border: 1px ridge rgba(179, 95, 232, 0.873);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(233, 78, 215, 0.89);
+    box-shadow: 0 0 30px rgba(233, 78, 215, 0.89);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.card p {
+    font-size: 0.88rem;
+    color: white;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.btn {
+    display: inline-block;
+    text-align: center;
+    background: linear-gradient(135deg, #e65fb9 0%, #a01c8f 100%);
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #fd67df 0%, #d022b9 100%);
+    box-shadow: 0 0 10px rgba(248, 110, 232, 0.89);
+}
+
+/*estructura y diseño del contacto y redes sociales*/
+.redes-sociales {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/*medida del ícono*/
+.icono-png {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/*seguimiento del contacto y redes sociales*/
+.redes-sociales li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    background-color: rgba(26, 26, 26, 0.862);
+    border-radius: 8px;
+    padding: 12px 16px;
+    transition: all 0.2s ease;
+}
+
+.redes-sociales li a:hover {
+    background: linear-gradient(135deg, #d257ba 0%, #b01e9d 100%);
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px rgba(248, 110, 232, 0.89);
+}
+
+/*aside*/
+.barra-lateral {
+    flex: 1;
+    background-color: rgba(21, 21, 21, 0.904);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px ridge rgba(179, 95, 232, 0.873);
+    height: fit-content;
+    position: sticky;
+    top: 95px;
+}
+
+.widget {
+    margin-bottom: 25px;
+}
+
+.widget-titulo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(179, 95, 232, 0.873);
+    padding-bottom: 6px;
+}
+
+.widget-titulo h3 {
+    font-size: 1rem;
+    color: white;
+}
+
+.icono-png-small {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    box-shadow: 0 0 30px rgba(233, 78, 215, 0.89);
+    border-radius: 30px;
+}
+
+.widget ul {
+    list-style: none;
+}
+
+.widget ul li {
+    padding: 6px 0;
+    border-bottom: 1px dashed hsl(308, 73%, 46%);
+    font-size: 0.88rem;
+    color: white;
+}
+
+.widget p {
+    color: white;
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+}
+
+/*footer*/
+.pie {
+    background: rgba(21, 21, 21, 0.904);
+    border-top: 2.5px solid rgb(151, 63, 205);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: white;
+    font-size: 0.85rem;
+}
